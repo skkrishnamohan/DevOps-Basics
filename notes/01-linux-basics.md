@@ -129,7 +129,7 @@ su aparna
 ssh aparna@192.168.1.2
 ```
 
-`ssh` is a secure remote shell. The part before `@` is the user. The part after `@` is the machine’s IP address. SSH only works if the SSH service is running on the far side and the network path exists. I cover both in the lab and networking notes.
+`ssh` is a secure remote shell. The part before `@` is the user. The part after `@` is the machine’s IP address. SSH only works if the SSH service is running on the far side and the network path exists. The networking note covers that path.
 
 ## root and sudo
 

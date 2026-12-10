@@ -99,7 +99,7 @@ ip route add default via 192.168.2.1
 
 ## When the router is just another Linux machine
 
-In the lab the “router” is often a VM with two interfaces.
+The router in front of me is often just a Linux machine with two interfaces.
 
 ```text
 A 192.168.1.5                         C 192.168.2.5
@@ -159,7 +159,7 @@ Then `ping 192.168.2.5` from A gets replies. The TTL in the reply is a hop count
 ## How I debug “network is unreachable” and “no route to host”
 
 1. `ip addr` on both sides. Are the addresses in the ranges I think?
-2. Same `/24`? Then they should ping with no extra route. If they cannot, I check `ip link` and the virtual switch or VirtualBox network mode.
+2. Same `/24`? Then they should ping with no extra route. If they cannot, I check `ip link` and whether both machines are actually on that network.
 3. Different networks? `ip route` on the sender must contain the destination network or a default route.
 4. `ip route` on the destination must be able to send the reply back.
 5. If a Linux machine sits in the middle, `ip_forward` must be `1`.

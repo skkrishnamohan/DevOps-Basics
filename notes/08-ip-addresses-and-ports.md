@@ -85,15 +85,11 @@ If I open `https://10.0.2.15:8000` and the process is a development Flask server
 3. On the server, `curl` that exact URL. If this fails, the app is not serving what I think. Other machines are not the problem yet.
 4. If the listen address is `127.0.0.1` and I am connecting from somewhere else, change the app to `0.0.0.0` and restart.
 5. From the client, `ping` the server’s IP. If ping fails, go to the routing note. The port does not matter yet.
-6. From the client, `curl http://<server-ip>:<port>`. If ping works and curl hangs, I suspect a firewall or a VirtualBox mode that hides the guest.
+6. From the client, `curl http://<server-ip>:<port>`. If ping works and curl hangs, I suspect a firewall.
 7. If I used a name, check the DNS note. If I used `localhost` from my laptop, I was talking to the laptop.
-
-## Port forwarding sits on top of this
-
-On a NAT-only VM I still connect to `127.0.0.1` on the **host**, on the forwarded port. VirtualBox delivers it to the guest port. Inside the guest the app must be listening on an address NAT can reach, which means `0.0.0.0` or the guest’s NAT address, not only a host-only address on a different adapter.
 
 When I draw it, I label three numbers so I stop mixing them up:
 
 - the address the process binds
 - the port the process binds
-- the address and port I type on the client, which might be a forwarded pair
+- the address and port I type on the client

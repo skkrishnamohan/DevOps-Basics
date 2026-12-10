@@ -13,18 +13,16 @@ This is for me, and for anyone in the same spot:
 - I might be an operations person who has never built an application.
 - I might be a student, or someone in IT who skipped the fundamentals.
 
-The later tools (Docker, Kubernetes, Ansible, Chef, Puppet, Jenkins, CI/CD) sit on top of Linux, networking, applications, databases, and a lab. If those are shaky, every later error looks random.
+The later tools (Docker, Kubernetes, Ansible, Chef, Puppet, Jenkins, CI/CD) sit on top of Linux, networking, applications, and databases. If those are shaky, every later error looks random.
 
 ## The problems that kept stopping me
 
 I wrote these down so I recognise them when they show up again:
 
-- I could not get a basic lab running.
-- I could not connect to the virtual machine.
 - The Linux command line felt like a foreign language.
 - I did not know how to edit a file on the server.
 - An install failed because a dependency was missing (Java, Python, Node.js, Apache, NGINX, MySQL, MongoDB).
-- Two VMs could not talk to each other.
+- Two machines could not talk to each other.
 - A JSON or YAML file looked like noise, so I broke it with a bad indent or a missing comma.
 
 None of those are “DevOps problems.” They are prerequisite problems. Once I can handle them, the real tools get much quieter.
@@ -52,8 +50,6 @@ The app reads and writes a database
         v
 Git is how the code got onto the machine
 ```
-
-A virtual machine is just a Linux computer I can throw away. VirtualBox (or Vagrant on top of it) is how I create that computer on my laptop.
 
 ## What I am deliberately leaving for later
 
